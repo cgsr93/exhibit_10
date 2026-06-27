@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>정적 배경 이미지</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    .fullscreen-image {
+      width: 100%;
+      height: 100%;
+      background-image: url('image.jpg'); /* 여기에 1080x1920 세로 이미지 파일명 */
+      background-size: contain;     /* 화면 꽉 채우기 */
+      background-position: center; /* 중앙 정렬 */
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body>
+  <div class="fullscreen-image"></div>
+</body>
+</html>
